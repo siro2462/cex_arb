@@ -1,0 +1,22 @@
+{
+  "accounts": {
+    "account_a": {
+      "role": "entry"
+    },
+    "account_b": {
+      "role": "exit"
+    }
+  },
+  "trading": {
+    "symbol": "SUIUSDT",
+    "min_spread_threshold": 0.05,
+    "max_position_time": 300,
+    "leading_exchanges": ["binance", "okx", "bybit"],
+    "loop_interval": 0.05
+  },
+  "browser": {
+    "headless": false,
+    "viewport_width": 1920,
+    "viewport_height": 1080
+  }
+}
